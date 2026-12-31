@@ -18,6 +18,12 @@
 
         <!-- Estadisticas -->
         <DashboardStats />
+        <!-- Graficos del Dashboard -->
+         <DashboardCharts />
+         <!-- Tickets recientes -->
+          <RecentTickets />
+          <!-- Actividad reciente -->
+           <RecentActivity />
 
         <!-- Panel inferior -->
         <section class="card border-0 shadow-sm p-4 mt-4">
